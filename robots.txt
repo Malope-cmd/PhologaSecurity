@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phologasecurity.co.za/sitemap.xml
